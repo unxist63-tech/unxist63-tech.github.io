@@ -8,6 +8,7 @@ Studio website (GitHub Pages): game pages, support, privacy policies, and `app-a
 | `/sumsprint/` | Sum Sprint marketing URL |
 | `/sumsprint/support/` | Sum Sprint support URL |
 | `/sumsprint/privacy/` | Sum Sprint privacy policy URL |
+| `/letterdash/`, `/letterdash/support/`, `/letterdash/privacy/` | Letter Dash pages |
 | `/app-ads.txt` | AdMob seller declaration for publisher `pub-8214070738300952` |
 
 New game: copy `sumsprint/` to `<slug>/`, edit texts, add a card on `/`.
